@@ -1,3 +1,4 @@
+---
 # Agent brief: presentations as code
 
 Short rules. The details are in the neighbouring files.
